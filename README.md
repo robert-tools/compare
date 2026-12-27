@@ -1,21 +1,21 @@
-# 🗂️ @robert.tools/sample
+# 🗂️ @robert.tools/compare
 
-<description>
+A library with different basic compare tools
 
 ## 📜 Usage
 
 ### 🟢 Installation
 
 ```bash
-npm install @robert.tools/sample
+npm install @robert.tools/compare
 ```
 
 ### 📝 Sample usage
 
 ```typescript
-import { <name> } from '@robert.tools/sample';
+import { compare } from '@robert.tools/compare';
 
-<name>('hello'); // '<name>: hello'
+compare('hello'); // 'compare: hello'
 ```
 
 ## 🗃️ commands
