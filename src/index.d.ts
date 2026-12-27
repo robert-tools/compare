@@ -1,8 +1,10 @@
-/**
- * 🏷️ typing module
- * @version 1.0.0
- * @date 2026-12-27
- * @license MIT
- * @author Robert Willemelis <github.com/willi84>
- */
-export type SAMPLE = string;
+export type OBJECT = Record<string, unknown>;
+export type OPTS = {
+    equal?: boolean;
+};
+export type COMPARE_ITEM = {
+    key: string;
+    expected: any;
+    received: any;
+    type: 'missing' | 'extra' | 'mismatch';
+};

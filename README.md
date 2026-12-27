@@ -15,15 +15,17 @@ npm install @robert.tools/compare
 ```typescript
 import { compare } from '@robert.tools/compare';
 
-compare('hello'); // 'compare: hello'
+compare('hello', 'hello'); // true
+compare({ a: 1 }, { a: 1 }); // true
 ```
 
 ## 🗃️ commands
 
-After an npm install with `npm i` the following commands are available:
-
-* initialize placeholders: `npm run init <semantic>`
-* release a new version: `npm run release <semantic>`
+* **compare():** deep compare two values
+* **compareArrays():** deep compare two arrays
+* **compareObjects():** deep compare two objects
+* **compareJSON():** compares two JSON objects and identifies missing, mismatched,
+  and extra keys
 
 ## ⚖️ Notes
 
